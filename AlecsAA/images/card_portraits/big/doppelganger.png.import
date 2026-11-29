@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cs8kv1nw0ohvg"
-path="res://.godot/imported/doppelganger.png-820cdd9f055f6208f06fdb9ee38da490.ctex"
+path="res://.godot/imported/doppelganger.png-397c1b199336319c0093bd5b5593bbf2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://AlecsAA/images/card_portraits/doppelganger.png"
-dest_files=["res://.godot/imported/doppelganger.png-820cdd9f055f6208f06fdb9ee38da490.ctex"]
+source_file="res://AlecsAA/images/card_portraits/big/doppelganger.png"
+dest_files=["res://.godot/imported/doppelganger.png-397c1b199336319c0093bd5b5593bbf2.ctex"]
 
 [params]
 

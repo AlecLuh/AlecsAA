@@ -63,7 +63,7 @@
 
     <ItemGroup>
         <Folder Include="AlecsAACode\Cards\Interfaces\" />
-        <Folder Include="AlecsAA\images\powers\big\"/>
+        <Folder Include="AlecsAA\images\events\" />
     </ItemGroup>
 
     <Target Name="CheckDependencyPaths">

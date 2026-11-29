@@ -10,11 +10,9 @@ public static class ClawTagPatch
 {
     static void Postfix(CardModel __instance, ref HashSet<CardTag> __result)
     {
-        if (__instance is not Claw)
+        if (__instance is Claw)
         {
-            return;
+            __result = new HashSet<CardTag>(__result) { CustomEnums.Claw };
         }
-
-        __result = new HashSet<CardTag>(__result) { CustomEnums.Claw };
     }
 }
