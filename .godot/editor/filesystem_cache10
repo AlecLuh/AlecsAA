@@ -1,5 +1,5 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1795968470
+::res://::1796023721
 AlecsAA.json::JSON::-1::1795399454::0::1::::<><><>0<>0<><>::
 export_presets.cfg::TextFile::-1::1795399454::0::1::::<><><>0<>0<><>::
 ::res://AlecsAA/::1795399717
@@ -39,14 +39,15 @@ retrograde.png::CompressedTexture2D::4903224652643135075::1795884272::1795884518
 tempered_glass.png::CompressedTexture2D::2494139034748160395::1795399454::1795399717::1::::<><><>0<>0<>ac10089cb10edb39eb1bde7bf0310130<>res://.godot/imported/tempered_glass.png-9b5f79fcf4f0035a45d73a6eaa5b7acb.ctex::
 turbulent_takeoff.png::CompressedTexture2D::6767592891361343404::1795879185::1795879608::1::::<><><>0<>0<>5bbc2cd2431649537e813597a4fc0bfe<>res://.godot/imported/turbulent_takeoff.png-d7ba25b6b525aaf99a862eca81a5f8d5.ctex::
 vitrify.png::CompressedTexture2D::1569985956606779141::1795844443::1795847701::1::::<><><>0<>0<>d6cd22e5d1a6020b223bf06a3ffa85f5<>res://.godot/imported/vitrify.png-bfdaa2d1aec8e2817a5a5bd41b56d799.ctex::
-::res://AlecsAA/images/enchantments/::1796009877
+::res://AlecsAA/images/enchantments/::1796009905
 enchantment.png::CompressedTexture2D::4534832879934497::1795399599::1795399717::1::::<><><>0<>0<>b27e238a7d7fc118fc6766355f0024d3<>res://.godot/imported/enchantment.png-28dfee09921d2b24dda1d65cef778fdb.ctex::
 ferality.png::CompressedTexture2D::8422638900939100337::1795399717::1796009905::1::::<><><>0<>0<>ed9cd3df3c38baf39bbc16c5ff4dc854<>res://.godot/imported/ferality.png-bdec9b5281d7ceb9d4f96bb8bc34247b.ctex::
 handy.png::CompressedTexture2D::6768620195148662574::1795399717::1795399728::1::::<><><>0<>0<>0414746d61651b8eb898e0c2325a7a3a<>res://.godot/imported/handy.png-fa2c1c50a85d373df28db4145c874df0.ctex::
 heavy.png::CompressedTexture2D::4784290760156254256::1795399717::1795399728::1::::<><><>0<>0<>e013f892f9c78c65a873d1787d7f0714<>res://.godot/imported/heavy.png-2584f72cdecbac2ee99227671a732ab7.ctex::
 star_powered.png::CompressedTexture2D::9169070656922094668::1795399717::1795399728::1::::<><><>0<>0<>4fea7424af71995da1844caac706cd23<>res://.godot/imported/star_powered.png-ebbf0dc1334e8c2c39f69d286440509e.ctex::
 underhanded.png::CompressedTexture2D::2235646240715662257::1795399717::1795399728::1::::<><><>0<>0<>b24e91b7e31b6d51512e948e3fe126d8<>res://.godot/imported/underhanded.png-23f6b512873a03e8963bc50cca91fd55.ctex::
-::res://AlecsAA/images/events/::1795922775
+::res://AlecsAA/images/events/::1796028211
+doll_room.png::CompressedTexture2D::6896966005162426783::1796028189::1796028268::1::::<><><>0<>0<>4f201eae12eb00009a95078298704f2e<>res://.godot/imported/doll_room.png-56d0b0d7751f2bfe63f24412f1b3e79b.ctex::
 ::res://AlecsAA/images/powers/::1795881029
 power.png::CompressedTexture2D::1395978561429361607::1795399454::1795399717::1::::<><><>0<>0<>c802084eda8aa30356fd79f972a13582<>res://.godot/imported/power.png-9cc753b9c5b788f7e3ec0678d404e019.ctex::
 retrograde_power.png::CompressedTexture2D::7100370580488443012::1795847643::1795881029::1::::<><><>0<>0<>d8c92dec6633912b5af1cf209fa3094f<>res://.godot/imported/retrograde_power.png-6d348048af2f7a96149c2c3217d00b1b.ctex::
@@ -121,10 +122,10 @@ Underhanded.cs::CSharpScript::3546471125673798610::1795399717::0::1::::<><><>0<>
 StringExtensions.cs::CSharpScript::1803330723664196512::1795399599::0::1::::<><><>0<>0<><>::
 ::res://AlecsAACode/Other/::1795399717
 CustomEnums.cs::CSharpScript::6977240564874536761::1795399454::0::1::::<><><>0<>0<><>::
-::res://AlecsAACode/Other/Patches/::1796009768
+::res://AlecsAACode/Other/Patches/::1796028235
 ClawBuffPatch.cs::CSharpScript::5228976637932260519::1795399454::0::1::::<><><>0<>0<><>::
 ClawTagPatch.cs::CSharpScript::7650900631754522467::1795919317::0::1::::<><><>0<>0<><>::
-DollRoomPatch.cs::CSharpScript::9107779841184633592::1795922801::0::1::::<><><>0<>0<><>::
+DollRoomPatch.cs::CSharpScript::9107779841184633592::1796028235::0::1::::<><><>0<>0<><>::
 MatryoshkaPatches.cs::CSharpScript::2087455695484140868::1795843480::0::1::::<><><>0<>0<><>::
 StarPoweredConversionPatches.cs::CSharpScript::7862090618216694605::1796009768::0::1::::<><><>0<>0<><>::
 ::res://AlecsAACode/Powers/::1795537917
@@ -142,5 +143,5 @@ WristBlade.cs::CSharpScript::8225408944434681561::1795399600::0::1::::<><><>0<>0
 ::res://bin/::1789078209
 ::res://bin/ExportRelease/::1789078209
 ::res://bin/ExportRelease/net9.0/::1789078209
-::res://bin/ExportRelease/net9.0/publish/::1796009861
-AlecsAA.deps.json::JSON::-1::1796009861::0::1::::<><><>0<>0<><>::
+::res://bin/ExportRelease/net9.0/publish/::1796028260
+AlecsAA.deps.json::JSON::-1::1796023944::0::1::::<><><>0<>0<><>::

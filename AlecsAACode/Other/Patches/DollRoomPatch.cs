@@ -1,4 +1,5 @@
 using AlecsAA.AlecsAACode.Relics;
+using Godot;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Events;
@@ -121,11 +122,11 @@ public static class DollRoomPatches
 		SetEventFinished(e, L10NLookup(e, choice.descriptionKey));
 	}
 }
-/*
+
 [HarmonyPatch(typeof(EventModel), "InitialPortraitPath", MethodType.Getter)]
 public static class DollRoomArtPatch
 {
-	private const string NewArt = "res://YourMod/images/events/doll_room.png";
+	private const string NewArt = "res://AlecsAA/images/events/doll_room.png";
 
 	private static void Postfix(EventModel __instance, ref string __result)
 	{
@@ -135,4 +136,3 @@ public static class DollRoomArtPatch
 		}
 	}
 }
-*/
