@@ -6,7 +6,7 @@ using MegaCrit.Sts2.Core.Models;
 
 namespace AlecsAA.AlecsAACode.Enchantments;
 
-public class Feral : AlecsAAEnchantment
+public class Ferality : AlecsAAEnchantment
 {
     private bool _usedThisTurn;
     

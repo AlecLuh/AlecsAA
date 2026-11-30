@@ -1,11 +1,10 @@
 {
   "CLAW.description": "Deal {Damage:diff()} damage.\nIncrease the damage of ALL your cards containing \"Claw\" by {Increase:diff()}.",
-  "FERAL.title": "Ferality",
   "ALECSAA-CLAW_MACHINE.description" : "Deal {Damage:diff()} damage to a random enemy {Repeat:diff()} times. \nPut a random 0 {energyPrefix:energyIcons(1)} card from your [gold]Draw Pile[/gold] into your [gold]Hand[/gold].",
   "ALECSAA-CLAW_MACHINE.title" :  "Claw Machine", 
   "ALECSAA-CONJURE.description" :  "Put ALL [gold]Souls[/gold] from your\n[gold]Draw Pile[/gold] and [gold]Discard Pile[/gold]\ninto your [gold]Hand[/gold].",
   "ALECSAA-CONJURE.title" :  "Conjure",
-  "ALECSAA-DOPPELGANGER.description" : "Next turn, gain X{IfUpgraded:show:+1} {energyPrefix:energyIcons(1)}\nand draw X{IfUpgraded:show:+1} cards.",
+  "ALECSAA-DOPPELGANGER.description" : "Next turn, gain {IfUpgraded:show:X+1|X} {energyPrefix:energyIcons(1)}\nand draw {IfUpgraded:show:X+1|X} cards.",
   "ALECSAA-DOPPELGANGER.title" : "Doppelganger",
   "ALECSAA-FLICK.description" : "[gold]Osty[/gold] deals {OstyDamage:diff()} damage.",
   "ALECSAA-FLICK.title" : "Flick",

@@ -18,7 +18,7 @@ public partial class MainFile : Node
 
     public static void Initialize()
     {
-        ModConfigRegistry.Register(ModId, new AlecsAAConfig());
+        //ModConfigRegistry.Register(ModId, new AlecsAAConfig());
 
         
         var assembly = Assembly.GetExecutingAssembly();

@@ -19,7 +19,7 @@ public class VolatileMemory() : AlecsAARelic
 
     public override bool HasUponPickupEffect => true;
 
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => HoverTipFactory.FromEnchantment<Feral>();
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => HoverTipFactory.FromEnchantment<Ferality>();
 
     public override async Task AfterObtained()
     {
@@ -29,7 +29,7 @@ public class VolatileMemory() : AlecsAARelic
                 Cancelable = false,
                 RequireManualConfirmation = true
             };
-        Feral canonicalEnchantment = ModelDb.Enchantment<Feral>();
+        Ferality canonicalEnchantment = ModelDb.Enchantment<Ferality>();
         foreach (CardModel item in await CardSelectCmd.FromDeckForEnchantment(Owner, canonicalEnchantment, 1, prefs))
         {
             CardCmd.Enchant(canonicalEnchantment.ToMutable(), item, 1m);

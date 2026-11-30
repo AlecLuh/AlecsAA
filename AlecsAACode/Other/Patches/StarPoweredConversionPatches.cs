@@ -41,7 +41,9 @@ public static class StarPoweredConversionPatches
                 
                 // Default star cost for cards with no star cost is -1.
                 // This clamps the min up to 0 before adding energyCost.
-                __result = Math.Max(0, __instance.BaseStarCost) + energyCost;
+                int starCost = Math.Max(0, __result);
+
+                __result = starCost + energyCost;
             }
         }
     }

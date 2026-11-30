@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dr88vq0pprr34"
-path="res://.godot/imported/feral.png-d4dd44188867df88137055758096e8f7.ctex"
+path="res://.godot/imported/ferality.png-bdec9b5281d7ceb9d4f96bb8bc34247b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://AlecsAA/images/enchantments/feral.png"
-dest_files=["res://.godot/imported/feral.png-d4dd44188867df88137055758096e8f7.ctex"]
+source_file="res://AlecsAA/images/enchantments/ferality.png"
+dest_files=["res://.godot/imported/ferality.png-bdec9b5281d7ceb9d4f96bb8bc34247b.ctex"]
 
 [params]
 
