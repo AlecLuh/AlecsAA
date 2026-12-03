@@ -1,13 +1,19 @@
 {
+  "ALECSAA-CHO_NOTE.description" : "This card gains “Cho”.",
+  "ALECSAA-CHO_NOTE.title" : "Cho Note",
   "ALECSAA-HANDY.description" : "When this card is played, add a [gold]Flick[/gold] into your [gold]Hand[/gold].",
   "ALECSAA-HANDY.extraCardText" : "Add a Flick into your\nHand.",
   "ALECSAA-HANDY.title" : "Handy",
   "ALECSAA-HEAVY.description" : "Strength affects this card [blue]{Amount}[/blue] additional times.",
   "ALECSAA-HEAVY.title" : "Heavy",
+  "ALECSAA-KI_NOTE.description" : "This card gains “Ki”.",
+  "ALECSAA-KI_NOTE.title" : "Ki Note",
   "ALECSAA-FERALITY.description" : "The first time you play this card each turn, return it to your [gold]Hand[/gold].",
   "ALECSAA-FERALITY.title" : "Ferality",
   "ALECSAA-STAR_POWERED.description" : "This card costs {Stars:starIcons()} instead of {energyPrefix:energyIcons(1)}.",
   "ALECSAA-STAR_POWERED.title" : "Star Powered",
   "ALECSAA-UNDERHANDED.description" : "This card has [gold]Sly[/gold].",
-  "ALECSAA-UNDERHANDED.title" : "Underhanded"
+  "ALECSAA-UNDERHANDED.title" : "Underhanded",
+  "ALECSAA-WAH_NOTE.description" : "This card gains “Wah”.",
+  "ALECSAA-WAH_NOTE.title" : "Wah Note"
 }

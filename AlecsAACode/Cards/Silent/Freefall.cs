@@ -12,7 +12,10 @@ namespace AlecsAA.AlecsAACode.Cards.Silent;
 [Pool(typeof(SilentCardPool))]
 public class Freefall() : AlecsAACard(2, CardType.Skill, CardRarity.Rare, TargetType.Self)
 {
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [
+        CardKeyword.Sly,
+        CardKeyword.Exhaust
+    ];
     
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
     {
