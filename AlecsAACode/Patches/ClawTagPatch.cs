@@ -1,9 +1,10 @@
+using AlecsAA.AlecsAACode.Other;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
 
-namespace AlecsAA.AlecsAACode.Other.Patches;
+namespace AlecsAA.AlecsAACode.Patches;
 
 [HarmonyPatch(typeof(CardModel), "CanonicalTags", MethodType.Getter)]
 public static class ClawTagPatch

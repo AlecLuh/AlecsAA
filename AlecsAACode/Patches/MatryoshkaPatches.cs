@@ -13,7 +13,7 @@ using MegaCrit.Sts2.Core.Nodes.Screens.TreasureRoomRelic;
 using MegaCrit.Sts2.Core.Random;
 using MegaCrit.Sts2.Core.Runs;
 
-namespace AlecsAA.AlecsAACode.Other.Patches;
+namespace AlecsAA.AlecsAACode.Patches;
 
 internal static class MatryoshkaInfo
 {

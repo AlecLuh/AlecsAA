@@ -1,10 +1,11 @@
 using AlecsAA.AlecsAACode.Cards.Interfaces;
+using AlecsAA.AlecsAACode.Other;
 using Godot;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
 
-namespace AlecsAA.AlecsAACode.Other.Patches;
+namespace AlecsAA.AlecsAACode.Patches;
 
 [HarmonyPatch(typeof(Claw), "OnPlay")]
 public static class ClawBuffPatch

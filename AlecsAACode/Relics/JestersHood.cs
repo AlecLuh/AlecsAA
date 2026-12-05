@@ -1,5 +1,4 @@
 using AlecsAA.AlecsAACode.Enchantments;
-using AlecsAA.AlecsAACode.Relics;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
