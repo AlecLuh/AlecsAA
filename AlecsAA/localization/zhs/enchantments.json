@@ -1,0 +1,23 @@
+{
+  "ALECSAA-CHO_NOTE.description" : "This card gains “Cho”.",
+  "ALECSAA-CHO_NOTE.title" : "Cho Note",
+  "ALECSAA-FERALITY.description": "每回合首次打出这张牌时，将其放回你的[gold]手牌[/gold]。",
+  "ALECSAA-FERALITY.title": "野性",
+  "ALECSAA-HANDY.description": "打出这张牌时，将一张[gold]弹指[/gold]加入你的[gold]手牌[/gold]。",
+  "ALECSAA-HANDY.extraCardText": "将一张弹指加入你的手牌。",
+  "ALECSAA-HANDY.title": "顺手的事",
+  "ALECSAA-HEAVY.description": "力量对这张牌额外生效[blue]{Amount}[/blue]次。",
+  "ALECSAA-HEAVY.title": "沉重",
+  "ALECSAA-KI_NOTE.description" : "This card gains “Ki”.",
+  "ALECSAA-KI_NOTE.title" : "Ki Note",
+  "ALECSAA-NOTE_TITLE.cho": "啾",
+  "ALECSAA-NOTE_TITLE.ki": "叽",
+  "ALECSAA-NOTE_TITLE.wah": "哇",
+  "ALECSAA-NOTE_TITLE.separation": " ",
+  "ALECSAA-STAR_POWERED.description": "这张牌消耗{Stars:starIcons()}，而非{energyPrefix:energyIcons(1)}。",
+  "ALECSAA-STAR_POWERED.title": "星能",
+  "ALECSAA-UNDERHANDED.description": "这张牌获得[gold]奇巧[/gold]。",
+  "ALECSAA-UNDERHANDED.title": "阴险",
+  "ALECSAA-WAH_NOTE.description" : "This card gains “Wah”.",
+  "ALECSAA-WAH_NOTE.title" : "Wah Note"
+}

@@ -1,0 +1,23 @@
+{
+  "CLAW.description": "造成{Damage:diff()}点伤害。\n所有名称中含有“爪击”的卡牌的伤害增加{Increase:diff()}点。",
+  "ALECSAA-CLAW_MACHINE.description": "对随机敌人造成{Damage:diff()}点伤害{Repeat:diff()}次。\n将你[gold]抽牌堆[/gold]中的一张随机0{energyPrefix:energyIcons(1)}牌放入你的[gold]手牌[/gold]。",
+  "ALECSAA-CLAW_MACHINE.title": "爪击？抓机！",
+  "ALECSAA-CONJURE.description": "将你[gold]抽牌堆[/gold]和[gold]弃牌堆[/gold]中的所有[gold]灵魂[/gold]放入你的[gold]手牌[/gold]。",
+  "ALECSAA-CONJURE.title": "魂兮归来",
+  "ALECSAA-DOPPELGANGER.description": "下回合，获得{IfUpgraded:show:X+1|X}{energyPrefix:energyIcons(1)}，抽{IfUpgraded:show:X+1|X}张牌。",
+  "ALECSAA-DOPPELGANGER.title": "双重存在",
+  "ALECSAA-FLICK.description": "[gold]奥斯提[/gold]造成{OstyDamage:diff()}点伤害。",
+  "ALECSAA-FLICK.title": "弹指",
+  "ALECSAA-FREEFALL.description": "丢弃你[gold]抽牌堆[/gold]中的所有牌。\n触发所有[gold]奇巧[/gold]效果。",
+  "ALECSAA-FREEFALL.title": "自由落体",
+  "ALECSAA-HAMMERS.description": "选择你[gold]弃牌堆[/gold]中的{Cards:diff()}张牌，将其[gold]变化[/gold]为[gold]{Cards:plural:{IfUpgraded:show:仆从增援+|仆从增援}[/gold]|{IfUpgraded:show:仆从增援+|仆从增援}[/gold]}。",
+  "ALECSAA-HAMMERS.title": "大锤！！",
+  "ALECSAA-MINION_REINFORCEMENT.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n[gold]铸造[/gold]{Forge:diff()}。",
+  "ALECSAA-MINION_REINFORCEMENT.title": "仆从增援",
+  "ALECSAA-RETROGRADE.description": "在你的回合开始时，抽1张牌，并将你[gold]手牌[/gold]中的1张牌放到[gold]抽牌堆[/gold]顶部。",
+  "ALECSAA-RETROGRADE.title": "逆行倒施",
+  "ALECSAA-TURBULENT_TAKEOFF.description": "造成{Damage:diff()}点伤害两次。\n将2张[gold]碎屑[/gold]加入你的[gold]手牌[/gold]。",
+  "ALECSAA-TURBULENT_TAKEOFF.title": "一波三折",
+  "ALECSAA-VITRIFY.description": "{IfUpgraded:show:[gold]激发[/gold]|移除}你所有的充能球。\n每{IfUpgraded:show:[gold]激发[/gold]|移除}一个充能球，[gold]生成[/gold]1个[gold]玻璃[/gold]充能球。",
+  "ALECSAA-VITRIFY.title": "玻璃化"
+}

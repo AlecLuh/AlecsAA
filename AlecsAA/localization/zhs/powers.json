@@ -1,0 +1,6 @@
+{
+  "ALECSAA-RETROGRADE_POWER.description": "在你的回合开始时，抽1张牌，并将你[gold]手牌[/gold]中的一张牌放到[gold]抽牌堆[/gold]顶部。",
+  "ALECSAA-RETROGRADE_POWER.selectionScreenPrompt": "选择要放到你抽牌堆顶的牌",
+  "ALECSAA-RETROGRADE_POWER.smartDescription": "在你的回合开始时，抽{Amount:plural:[blue]{}[/blue]张牌|[blue]{}[/blue]张牌}，并将你[gold]手牌[/gold]中的{Amount:plural:[blue]{}[/blue]张牌|[blue]{}[/blue]张牌}放到[gold]抽牌堆[/gold]顶部。",
+  "ALECSAA-RETROGRADE_POWER.title": "逆行倒施"
+}
