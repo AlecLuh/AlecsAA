@@ -11,6 +11,10 @@ namespace AlecsAA.AlecsAACode.Cards.Regent;
 [Pool(typeof(TokenCardPool))]
 public class MinionReinforcement() : AlecsAACard(0, CardType.Skill, CardRarity.Common, TargetType.Self)
 {
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [
+        CardKeyword.Exhaust
+    ];
+    
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new BlockVar(5m, ValueProp.Move),
