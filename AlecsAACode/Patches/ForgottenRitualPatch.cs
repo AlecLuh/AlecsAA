@@ -13,7 +13,15 @@ public class ForgottenRitualPatch
     {
         static void Postfix(CardModel __instance, ref int __result)
         {
-            if (__instance is ForgottenRitual) __result = 2;
+            if (!AlecsAAConfig.ForgottenRitual)
+            {
+                return;
+            }
+
+            if (__instance is ForgottenRitual)
+            {
+                __result = 2;
+            }
         }
     }
 
@@ -22,6 +30,11 @@ public class ForgottenRitualPatch
     {
         static bool Prefix(ref Task __result)
         {
+            if (!AlecsAAConfig.ForgottenRitual)
+            {
+                return true;
+            }
+
             __result = Task.CompletedTask;
             return false;
         }
@@ -30,7 +43,15 @@ public class ForgottenRitualPatch
     [HarmonyPatch(typeof(ForgottenRitual), "ShouldGlowGoldInternal", MethodType.Getter)]
     public static class ForgottenRitualRemoveGlowPatch
     {
-        static void Postfix(ref bool __result) => __result = false;
+        static void Postfix(ref bool __result)
+        {
+            if (!AlecsAAConfig.ForgottenRitual)
+            {
+                return;
+            }
+
+            __result = false;
+        }
     }
     
     [HarmonyPatch(typeof(AbstractModel), "AfterCardExhausted")]
@@ -40,6 +61,12 @@ public class ForgottenRitualPatch
             PlayerChoiceContext choiceContext, CardModel card, bool causedByEthereal)
         {
             await __result;
+
+            if (!AlecsAAConfig.ForgottenRitual)
+            {
+                return;
+            }
+
             if (card is ForgottenRitual ritual && card == __instance)
             {
                 await PlayerCmd.GainEnergy(ritual.DynamicVars.Energy.IntValue, ritual.Owner);

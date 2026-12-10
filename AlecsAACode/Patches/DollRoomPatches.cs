@@ -39,13 +39,29 @@ public class DollRoomPatches
 				descriptionKey = "DOLL_ROOM.pages.DAUGHTER_OF_WIND.description"
 			},
 			new DollChoice
-				{ relic = ModelDb.Relic<MrStruggles>(), descriptionKey = "DOLL_ROOM.pages.MR_STRUGGLES.description" },
-			new DollChoice { relic = ModelDb.Relic<BingBong>(), descriptionKey = "DOLL_ROOM.pages.FABLE.description" },
+			{
+				relic = ModelDb.Relic<MrStruggles>(),
+				descriptionKey = "DOLL_ROOM.pages.MR_STRUGGLES.description"
+			},
 			new DollChoice
-				{ relic = ModelDb.Relic<Matryoshka>(), descriptionKey = "DOLL_ROOM.pages.MATRYOSHKA.description" },
+			{
+				relic = ModelDb.Relic<BingBong>(),
+				descriptionKey = "DOLL_ROOM.pages.FABLE.description"
+			},
 			new DollChoice
-				{ relic = ModelDb.Relic<DuVuDoll>(), descriptionKey = "DOLL_ROOM.pages.DU_VU_DOLL.description" }
+			{ 
+				relic = ModelDb.Relic<Matryoshka>(),
+				descriptionKey = "DOLL_ROOM.pages.MATRYOSHKA.description"
+			},
+			new DollChoice
+			{
+				relic = ModelDb.Relic<DuVuDoll>(),
+				descriptionKey = "DOLL_ROOM.pages.DU_VU_DOLL.description"
+			}
 		};
+		
+		private static List<DollChoice> EnabledDolls =>
+			_dolls.Where(doll => ConfigPatches.RelicIsEnabled(doll.relic)).ToList();
 
 		private static readonly Action<DollRoom> StopAudio =
 			AccessTools.MethodDelegate<Action<DollRoom>>(AccessTools.Method(typeof(DollRoom), "StopAudio"));
@@ -85,14 +101,14 @@ public class DollRoomPatches
 
 		private static async Task ChooseRandom(DollRoom e)
 		{
-			await ChooseDollAndShowDescription(e, e.Rng.NextItem(_dolls));
+			await ChooseDollAndShowDescription(e, e.Rng.NextItem(EnabledDolls));
 		}
 
 		private static async Task TakeSomeTime(DollRoom e)
 		{
 			await CreatureCmd.Damage(new ThrowingPlayerChoiceContext(), e.Owner.Creature,
 				(DamageVar)e.DynamicVars["TakeTimeHpLoss"], null, null, null);
-			IEnumerable<DollChoice> enumerable = _dolls.ToList().StableShuffle(e.Rng).Take(2);
+			IEnumerable<DollChoice> enumerable = EnabledDolls.StableShuffle(e.Rng).Take(2);
 			List<EventOption> list = new List<EventOption>();
 			foreach (DollChoice item in enumerable)
 			{
@@ -106,7 +122,7 @@ public class DollRoomPatches
 		{
 			await CreatureCmd.Damage(new ThrowingPlayerChoiceContext(), e.Owner.Creature,
 				(DamageVar)e.DynamicVars["ExamineHpLoss"], null, null, null);
-			IEnumerable<DollChoice> enumerable = _dolls.ToList().StableShuffle(e.Rng);
+			IEnumerable<DollChoice> enumerable = EnabledDolls.ToList().StableShuffle(e.Rng);
 			List<EventOption> list = new List<EventOption>();
 			foreach (DollChoice item in enumerable)
 			{
@@ -145,10 +161,36 @@ public class DollRoomPatches
 
 		private static void Postfix(EventModel __instance, ref string __result)
 		{
+			if (!AlecsAAConfig.Matryoshka && !AlecsAAConfig.DuVuDoll)
+			{
+				return;
+			}
+			
 			if (__instance is DollRoom)
 			{
 				__result = NewArt;
 			}
+		}
+	}
+	
+	[HarmonyPatch(typeof(DollRoom), "CanonicalVars", MethodType.Getter)]
+	public static class DollCountVarPatch
+	{
+		static void Postfix(ref IEnumerable<DynamicVar> __result)
+		{
+			int dollCount = 3;
+
+			if (AlecsAAConfig.Matryoshka)
+			{
+				dollCount++;
+			}
+
+			if (AlecsAAConfig.DuVuDoll)
+			{
+				dollCount++;
+			}
+
+			__result = __result.Append(new DynamicVar("DollCount", dollCount)).ToList();
 		}
 	}
 }

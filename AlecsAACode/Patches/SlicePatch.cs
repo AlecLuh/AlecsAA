@@ -17,6 +17,11 @@ public class SlicePatch
         {
             await __result;
 
+            if (!AlecsAAConfig.Slice)
+            {
+                return;
+            }
+
             if (__instance.IsUpgraded)
             {
                 CardModel cardModel = (await CardSelectCmd.FromHand(
@@ -47,6 +52,11 @@ public class SlicePatch
     {
         static bool Prefix(Slice __instance)
         {
+            if (!AlecsAAConfig.Slice)
+            {
+                return true;
+            }
+
             __instance.DynamicVars.Damage.UpgradeValueBy(2m);
             return false;
         }

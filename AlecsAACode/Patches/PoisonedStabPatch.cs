@@ -8,10 +8,15 @@ namespace AlecsAA.AlecsAACode.Patches;
 public class PoisonedStabPatch
 {
     [HarmonyPatch(typeof(CardModel), "CanonicalTags", MethodType.Getter)]
-    public static class StrikeTagPatch
+    public static class PoisonedStabStrikeTagPatch
     {
         static void Postfix(CardModel __instance, ref HashSet<CardTag> __result)
         {
+            if (!AlecsAAConfig.PoisonedStab)
+            {
+                return;
+            }
+
             if (__instance is PoisonedStab)
             {
                 __result = new HashSet<CardTag>(__result) { CardTag.Strike };

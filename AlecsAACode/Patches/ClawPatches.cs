@@ -14,6 +14,11 @@ public class ClawPatches
     {
         static void Postfix(Claw __instance, ref Task __result)
         {
+            if (!AlecsAAConfig.Claw)
+            {
+                return;
+            }
+            
             __result = AfterOnPlayPatch(__instance, __result);
         }
 
@@ -44,6 +49,11 @@ public class ClawPatches
     {
         static void Postfix(CardModel __instance, ref HashSet<CardTag> __result)
         {
+            if (!AlecsAAConfig.Claw)
+            {
+                return;
+            }
+
             if (__instance is Claw)
             {
                 __result = new HashSet<CardTag>(__result) { CustomEnums.Claw };

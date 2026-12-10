@@ -17,6 +17,11 @@ public class OneForAllPatches
     {
         static void Postfix(CardModel __instance, ref bool __result)
         {
+            if (!AlecsAAConfig.OneForAll)
+            {
+                return;
+            }
+
             if (__instance is OneForAll)
             {
                 __result = true;
@@ -29,6 +34,11 @@ public class OneForAllPatches
     {
         static void Postfix(CardModel __instance, ref int __result)
         {
+            if (!AlecsAAConfig.OneForAll)
+            {
+                return;
+            }
+
             if (__instance is OneForAll)
             {
                 __result = 2;
@@ -41,6 +51,11 @@ public class OneForAllPatches
     {
         static void Postfix(CardModel __instance, ref CardType __result)
         {
+            if (!AlecsAAConfig.OneForAll)
+            {
+                return;
+            }
+
             if (__instance is OneForAll)
             {
                 __result = CardType.Skill;
@@ -53,6 +68,11 @@ public class OneForAllPatches
     {
         static void Postfix(CardModel __instance, ref TargetType __result)
         {
+            if (!AlecsAAConfig.OneForAll)
+            {
+                return;
+            }
+
             if (__instance is OneForAll)
             {
                 __result = TargetType.Self;
@@ -65,6 +85,11 @@ public class OneForAllPatches
     {
         static void Postfix(ref IEnumerable<DynamicVar> __result)
         {
+            if (!AlecsAAConfig.OneForAll)
+            {
+                return;
+            }
+
             __result = new List<DynamicVar> { new BlockVar(10m, ValueProp.Move) };
         }
     }
@@ -74,6 +99,11 @@ public class OneForAllPatches
     {
         static bool Prefix(OneForAll __instance)
         {
+            if (!AlecsAAConfig.OneForAll)
+            {
+                return true;
+            }
+
             __instance.DynamicVars.Block.UpgradeValueBy(4m);
             return false;
         }
@@ -84,6 +114,11 @@ public class OneForAllPatches
     {
         static bool Prefix(OneForAll __instance, ref Task __result, PlayerChoiceContext choiceContext, CardPlay cardPlay)
         {
+            if (!AlecsAAConfig.OneForAll)
+            {
+                return true;
+            }
+
             __result = OnPlay(__instance, cardPlay);
             return false;
         }

@@ -12,10 +12,14 @@ public class SpectrumShiftPatch
     {
         static void Postfix(CardModel __instance, ref CardRarity __result)
         {
+            if (!AlecsAAConfig.SpectrumShift)
+            {
+                return;
+            }
+
             if (__instance is SpectrumShift)
             {
                 __result = CardRarity.Rare;
-
             }
         }
     }

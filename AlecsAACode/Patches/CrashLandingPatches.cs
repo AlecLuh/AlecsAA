@@ -13,7 +13,15 @@ public class CrashLandingPatches
     {
         static void Postfix(CardModel __instance, ref int __result)
         {
-            if (__instance is CrashLanding) __result = 2;
+            if (!AlecsAAConfig.CrashLanding)
+            {
+                return;
+            }
+
+            if (__instance is CrashLanding)
+            {
+                __result = 2;
+            }
         }
     }
 
@@ -22,6 +30,11 @@ public class CrashLandingPatches
     {
         static void Postfix(ref IEnumerable<DynamicVar> __result)
         {
+            if (!AlecsAAConfig.CrashLanding)
+            {
+                return;
+            }
+
             __result = new List<DynamicVar> { new DamageVar(27m, ValueProp.Move) };
         }
     }
@@ -31,6 +44,11 @@ public class CrashLandingPatches
     {
         static bool Prefix(CrashLanding __instance)
         {
+            if (!AlecsAAConfig.CrashLanding)
+            {
+                return true;
+            }
+
             __instance.DynamicVars.Damage.UpgradeValueBy(8m);
             return false;
         }

@@ -15,6 +15,11 @@ public class DrumOfBattlePatches
     {
         static void Postfix(CardModel __instance, ref int __result)
         {
+            if (!AlecsAAConfig.DrumOfBattle)
+            {
+                return;
+            }
+
             if (__instance is DrumOfBattle)
             {
                 __result = 0;
@@ -27,6 +32,11 @@ public class DrumOfBattlePatches
     {
         static void Postfix(CardModel __instance, ref CardType __result)
         {
+            if (!AlecsAAConfig.DrumOfBattle)
+            {
+                return;
+            }
+
             if (__instance is DrumOfBattle)
             {
                 __result = CardType.Power;
@@ -40,6 +50,12 @@ public class DrumOfBattlePatches
         static async Task Postfix(Task __result, DrumOfBattle __instance, PlayerChoiceContext choiceContext)
         {
             await __result;
+
+            if (!AlecsAAConfig.DrumOfBattle)
+            {
+                return;
+            }
+
             await CreatureCmd.TriggerAnim(__instance.Owner.Creature, "PowerUp", __instance.Owner.Character.PowerUpAnimDelay);
             await PowerCmd.Apply<DrumOfBattlePower>(choiceContext, __instance.Owner.Creature, 1m, __instance.Owner.Creature, __instance);
         }
@@ -50,6 +66,11 @@ public class DrumOfBattlePatches
     {
         static bool Prefix(ref Task __result)
         {
+            if (!AlecsAAConfig.DrumOfBattle)
+            {
+                return true;
+            }
+
             __result = Task.CompletedTask;
             return false;
         }
@@ -60,6 +81,11 @@ public class DrumOfBattlePatches
     {
         static bool Prefix(DrumOfBattle __instance)
         {
+            if (!AlecsAAConfig.DrumOfBattle)
+            {
+                return true;
+            }
+
             __instance.DynamicVars.Cards.UpgradeValueBy(1m);
             return false;
         }

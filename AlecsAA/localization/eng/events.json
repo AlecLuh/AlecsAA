@@ -1,5 +1,5 @@
 {
   "DOLL_ROOM.pages.DU_VU_DOLL.description": "An ominous whisper drowns out all the noise.\n[jitter][red]“FEED ME YOUR PAIN.”[/red][/jitter]",
-  "DOLL_ROOM.pages.INITIAL.options.EXAMINE.description": "Lose [red]{ExamineHpLoss}[/red] HP. Choose [blue]1[/blue] of [blue]5[/blue] [gold]Doll Relics[/gold].",
+  "DOLL_ROOM.pages.INITIAL.options.EXAMINE.description": "Lose [red]{ExamineHpLoss}[/red] HP. Choose [blue]1[/blue] of [blue]{DollCount}[/blue] [gold]Doll Relics[/gold].",
   "DOLL_ROOM.pages.MATRYOSHKA.description": "Upon opening the intricately painted doll, another one is revealed inside. A paper note is wedged beside it.\n[blue]“What is better than one? Two!”[/blue]."
 }          

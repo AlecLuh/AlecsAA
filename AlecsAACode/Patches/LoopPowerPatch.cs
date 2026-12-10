@@ -11,6 +11,11 @@ public class LoopPowerPatch
     {
         static bool Prefix(ref Task __result)
         {
+            if (!AlecsAAConfig.Loop)
+            {
+                return true;
+            }
+
             __result = Task.CompletedTask;
             return false;
         }
@@ -21,14 +26,21 @@ public class LoopPowerPatch
     {
         static void Postfix(AbstractModel __instance, OrbModel orb, ref int __result)
         {
+            if (!AlecsAAConfig.Loop)
+            {
+                return;
+            }
+
             if (__instance is not LoopPower loop)
             {
                 return;
             }
+
             if (orb.Owner != loop.Owner.Player)
             {
                 return;
             }
+
             if (orb != loop.Owner.Player.PlayerCombatState.OrbQueue.Orbs[0])
             {
                 return;

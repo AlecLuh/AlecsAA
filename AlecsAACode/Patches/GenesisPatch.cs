@@ -14,6 +14,11 @@ public class GenesisPatch
         {
             await __result;
 
+            if (!AlecsAAConfig.Genesis)
+            {
+                return;
+            }
+
             decimal stars = __instance.IsUpgraded ? 3m : 2m;
             await PlayerCmd.GainStars(stars, __instance.Owner);
         }
