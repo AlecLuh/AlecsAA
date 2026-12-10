@@ -1,6 +1,11 @@
 {
+  "ALECSAA-DRUM_OF_BATTLE_POWER.description" : "At the end of your turn, [gold]Exhaust[/gold] a random card in your [gold]Hand[/gold].",
+  "ALECSAA-DRUM_OF_BATTLE_POWER.smartDescription" : "At the end of your turn, [gold]Exhaust[/gold] [blue]{Amount}[/blue] random {Amount:plural:card|cards} in your [gold]Hand[/gold].",
+  "ALECSAA-DRUM_OF_BATTLE_POWER.title" : "Drum of Battle",
   "ALECSAA-RETROGRADE_POWER.description" : "At the start of your turn, draw a card and put a card from your [gold]Hand[/gold] on top of your [gold]Draw Pile[/gold].",
   "ALECSAA-RETROGRADE_POWER.selectionScreenPrompt": "Choose Cards to put on top of your Draw Pile",
   "ALECSAA-RETROGRADE_POWER.smartDescription" : "At the start of your turn, draw {Amount:plural:[blue]{}[/blue] card|[blue]{}[/blue] cards} and put {Amount:plural:[blue]{}[/blue] card|[blue]{}[/blue] cards} from your [gold]Hand[/gold] on top of your [gold]Draw Pile[/gold].",
-  "ALECSAA-RETROGRADE_POWER.title" : "Retrograde"
+  "ALECSAA-RETROGRADE_POWER.title" : "Retrograde",
+  "LOOP_POWER.description" : "Your rightmost Orb triggers its passive an additional time.",
+  "LOOP_POWER.smartDescription" : "Your rightmost Orb triggers its passive [blue]{Amount}[/blue] additional {Amount:plural:time|times}."
 }

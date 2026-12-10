@@ -1,5 +1,4 @@
 {
-  "CLAW.description": "Deal {Damage:diff()} damage.\nIncrease the damage of ALL your cards containing “Claw” by {Increase:diff()}.",
   "ALECSAA-CLAW_MACHINE.description" : "Deal {Damage:diff()} damage to a random enemy {Repeat:diff()} times. \nPut a random 0 {energyPrefix:energyIcons(1)} card from your [gold]Draw Pile[/gold] into your [gold]Hand[/gold].",
   "ALECSAA-CLAW_MACHINE.title" :  "Claw Machine", 
   "ALECSAA-CONJURE.description" :  "Put ALL [gold]Souls[/gold] from your\n[gold]Draw Pile[/gold] and [gold]Discard Pile[/gold]\ninto your [gold]Hand[/gold].",
@@ -19,6 +18,13 @@
   "ALECSAA-TURBULENT_TAKEOFF.description" : "Deal {Damage:diff()} damage twice.\nAdd 2 [gold]Debris[/gold] into your\n[gold]Hand[/gold].",
   "ALECSAA-TURBULENT_TAKEOFF.title" : "Turbulent Takeoff",
   "ALECSAA-VITRIFY.description" : "{IfUpgraded:show:[gold]Evoke[/gold]|Remove} all your Orbs.\nFor each Orb {IfUpgraded:show:[gold]Evoked[/gold]|removed},\n[gold]Channel[/gold] 1 [gold]Glass[/gold].",
-  "ALECSAA-VITRIFY.title" : "Vitrify"
-
+  "ALECSAA-VITRIFY.title" : "Vitrify",
+  "CLAW.description" : "Deal {Damage:diff()} damage.\nIncrease the damage of ALL your cards containing “Claw” by {Increase:diff()}.",
+  "DRUM_OF_BATTLE.description" : "Draw {Cards:diff()} cards.\nAt the end of your turn, [gold]Exhaust[/gold] a random card in your [gold]Hand[/gold].",
+  "FORGOTTEN_RITUAL.description" : "[gold]Exhaust[/gold].\nWhen this card is\n[gold]Exhausted[/gold], gain {Energy:energyIcons()}.",
+  "GENESIS.description" : "Gain {StarsPerTurn:starIcons()}.\nAt the start of your turn, gain {StarsPerTurn:starIcons()}.",
+  "LOOP.description": "Your rightmost Orb triggers its passive {Loop:diff()} additional {Loop:plural:time|times}.",
+  "ONE_FOR_ALL.description" : "Gain {Block:diff()} [gold]Block[/gold].\nAdd an [gold]Ethereal[/gold] copy of ALL 0 {energyPrefix:energyIcons(1)} cards from your [gold]Hand[/gold] into ALL other players' [gold]Hands[/gold].",
+  "POISONED_STAB.title" : "Poisoned Strike",
+  "SLICE.description" : "Deal {Damage:diff()} damage.\nDiscard 1 card{IfUpgraded:show:| at random}."
 }

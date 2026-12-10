@@ -46,10 +46,10 @@ public class ClawMachine() : AlecsAACard(2, CardType.Attack, CardRarity.Uncommon
             .Execute(choiceContext);
         
         CardPile pile = PileType.Draw.GetPile(Owner);
-        var cardModels = pile.Cards.Where(Filter).ToList();
-        if (cardModels.Any())
+        List<CardModel> cards = pile.Cards.Where(Filter).ToList();
+        if (cards.Any())
         {
-            CardModel card = cardModels.StableShuffle(Owner.RunState.Rng.CombatCardSelection).First();
+            CardModel card = cards.StableShuffle(Owner.RunState.Rng.CombatCardSelection).First();
             await CardPileCmd.Add(card, PileType.Hand);
         }
     }
