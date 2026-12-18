@@ -1,7 +1,10 @@
 using System.Reflection;
+using System.Reflection.Emit;
 using System.Text.RegularExpressions;
 using AlecsAA.AlecsAACode.Enchantments;
+using BaseLib.Utils.Patching;
 using HarmonyLib;
+using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Models;
@@ -84,4 +87,81 @@ public class NoteEnchantPatches
             return newNote + Loc("separation") + cardTitle;
         }
     }
+
+    // Credit to @Pikcube for creating the code for the transpiler which AddVFXPatch relies on.
+    // This code will be unimplemented until Tempo library releases so I can use (basically) async prefixes that can
+    // play melodyVFX. The transpiler is for where I'm hooking onto playing a melody *after* another melody.
+    /*
+    [HarmonyPatch]
+    public static class AddVFXPatch
+    {
+        static IEnumerable<MethodBase> TargetMethods()
+        {
+            foreach (var type in AccessTools.AllTypes()
+                         .Where(t => t.IsSubclassOf(typeof(CardModel)) && !t.IsAbstract))
+            {
+                var method = type.GetMethod("OnPlay",
+                    BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+
+                var moveNext = AccessTools.AsyncMoveNext(method);
+
+                if (moveNext != null)
+                    yield return AccessTools.AsyncMoveNext(method);
+            }
+        }
+
+        [HarmonyTranspiler]
+        private static IEnumerable<CodeInstruction> Transpiler(
+            IEnumerable<CodeInstruction> instructions,
+            ILGenerator generator,
+            MethodBase original
+        )
+        {
+            var codeInstructions = instructions as CodeInstruction[] ?? [.. instructions];
+            var codeMatcher = new CodeMatcher(codeInstructions, generator);
+
+            codeMatcher
+                .MatchStartForward(
+                    CodeMatch.LoadsConstant(CardTag.Wah),
+                    CodeMatch.Calls(typeof(MelodyCmd).Method("PlayMelodyVfx"))
+                );
+
+            if (codeMatcher.IsValid)
+            {
+                return AsyncMethodCall.Create(
+                    generator,
+                    codeInstructions,
+                    original,
+                    typeof(AddVFXPatch).Method("DoCho"),
+                    afterState: typeof(MelodyCmd).Method("PlayMelodyVfx")
+                );
+            }
+
+            codeMatcher
+                .Start()
+                .MatchStartForward(
+                    CodeMatch.LoadsConstant(CardTag.Ki),
+                    CodeMatch.Calls(typeof(MelodyCmd).Method("PlayMelodyVfx"))
+                );
+
+            if (codeMatcher.IsValid)
+            {
+                return AsyncMethodCall.Create(
+                    generator,
+                    codeInstructions,
+                    original,
+                    typeof(AddVFXPatch).Method("DoCho"),
+                    beforeState: typeof(MelodyCmd).Method("PlayMelodyVfx")
+                );
+            }
+
+            return codeInstructions;
+        }
+
+        private static async Task DoCho(CardModel __instance)
+        {
+            await MelodyCmd.PlayMelodyVfx(__instance.Owner.Creature, CardTag.Cho);
+        }
+    }
+    */
 }
