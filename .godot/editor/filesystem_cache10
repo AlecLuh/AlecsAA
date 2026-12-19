@@ -1,10 +1,11 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1796881625
+::res://::1797552943
 AlecsAA.json::JSON::-1::1796791970::0::1::::<><><>0<>0<><>::
 export_presets.cfg::TextFile::-1::1795399454::0::1::::<><><>0<>0<><>::
-::res://AlecsAA/::1795399717
-mod_image.png::CompressedTexture2D::3470745417782359951::1795399454::1795399717::1::::<><><>0<>0<>79f14c2dc61f0723ea45641713e4c177<>res://.godot/imported/mod_image.png-17e3858d0e0d18e63970631131a3a0f6.ctex::
-::res://AlecsAA/images/::1795922775
+README.md::TextFile::-1::1797552943::0::1::::<><><>0<>0<><>::
+::res://AlecsAA/::1797205710
+mod_image.png::CompressedTexture2D::257942840157782414::1797205673::1797552984::1::::<><><>0<>0<>97f34c3d35b7eddeacd07a1f5a8204c4<>res://.godot/imported/mod_image.png-17e3858d0e0d18e63970631131a3a0f6.ctex::
+::res://AlecsAA/images/::1797205686
 ::res://AlecsAA/images/card_portraits/::1796324586
 card.png::CompressedTexture2D::8902457519298990891::1795399454::1795399717::1::::<><><>0<>0<>23123036e3f95e06347ef83dab590e5a<>res://.godot/imported/card.png-675ff973a5b440cee432931ee0a80f5e.ctex::
 claw_machine.png::CompressedTexture2D::3385621740996503397::1795399717::1795480523::1::::<><><>0<>0<>cefec6563916af4a1abbc44a4e7fc352<>res://.godot/imported/claw_machine.png-709e6ac8845ae3f6bf6925d312ac2aec.ctex::
@@ -87,7 +88,7 @@ matryoshka.png::CompressedTexture2D::2138662005093679998::1795399718::1795399728
 solar_panel.png::CompressedTexture2D::6352044095667123423::1795399718::1795399728::1::::<><><>0<>0<>bd742fb596aaea720b20b8541cb8a19e<>res://.godot/imported/solar_panel.png-c6d3d5da742cac2391be39c4a7de372d.ctex::
 volatile_memory.png::CompressedTexture2D::6786581637529803804::1795399718::1795399728::1::::<><><>0<>0<>4bd37a4625c7af6436cc795dfd43d5b2<>res://.godot/imported/volatile_memory.png-0e2f3e075874eb0bb992a52f67d54ea0.ctex::
 wrist_blade.png::CompressedTexture2D::383068933750412151::1795399718::1795480523::1::::<><><>0<>0<>0908944adc349a38c406e0b7a894f2e2<>res://.godot/imported/wrist_blade.png-bcddc9b742e54d22f7cd4ea22f688f88.ctex::
-::res://AlecsAA/localization/::1796496158
+::res://AlecsAA/localization/::1797552694
 ::res://AlecsAA/localization/eng/::1797200592
 ancients.json::JSON::-1::1795399454::0::1::::<><><>0<>0<><>::
 cards.json::JSON::-1::1797200592::0::1::::<><><>0<>0<><>::
@@ -98,16 +99,6 @@ powers.json::JSON::-1::1796891045::0::1::::<><><>0<>0<><>::
 relics.json::JSON::-1::1796133262::0::1::::<><><>0<>0<><>::
 settings_ui.json::JSON::-1::1796882068::0::1::::<><><>0<>0<><>::
 static_hover_tips.json::JSON::-1::1795399454::0::1::::<><><>0<>0<><>::
-::res://AlecsAA/localization/zhs/::1797200386
-ancients.json::JSON::-1::1796496158::0::1::::<><><>0<>0<><>::
-cards.json::JSON::-1::1797200256::0::1::::<><><>0<>0<><>::
-card_keywords.json::JSON::-1::1796496158::0::1::::<><><>0<>0<><>::
-enchantments.json::JSON::-1::1796497138::0::1::::<><><>0<>0<><>::
-events.json::JSON::-1::1796496158::0::1::::<><><>0<>0<><>::
-powers.json::JSON::-1::1797200307::0::1::::<><><>0<>0<><>::
-relics.json::JSON::-1::1796498082::0::1::::<><><>0<>0<><>::
-settings_ui.json::JSON::-1::1796882068::0::1::::<><><>0<>0<><>::
-static_hover_tips.json::JSON::-1::1796496158::0::1::::<><><>0<>0<><>::
 ::res://AlecsAACode/::1796887431
 AlecsAAConfig.cs::CSharpScript::6864717642413080530::1796881851::0::1::::<><><>0<>0<><>::
 MainFile.cs::CSharpScript::3132431514567202548::1796887431::0::1::::<><><>0<>0<><>::
@@ -144,7 +135,7 @@ StringExtensions.cs::CSharpScript::1803330723664196512::1795399599::0::1::::<><>
 CustomEnums.cs::CSharpScript::6977240564874536761::1795399454::0::1::::<><><>0<>0<><>::
 IBuffableFromClawPlay.cs::CSharpScript::446153045777783573::1795399454::0::1::::<><><>0<>0<><>::
 PatchingUtilities.cs::CSharpScript::7530378769326528391::1796484235::0::1::::<><><>0<>0<><>::
-::res://AlecsAACode/Patches/::1796891924
+::res://AlecsAACode/Patches/::1797548182
 ClawPatches.cs::CSharpScript::5228976637932260519::1796889096::0::1::::<><><>0<>0<><>::
 ConfigPatches.cs::CSharpScript::502591971264225215::1796891226::0::1::::<><><>0<>0<><>::
 CrashLandingPatches.cs::CSharpScript::8721325663571513014::1796889969::0::1::::<><><>0<>0<><>::
@@ -154,7 +145,7 @@ ForgottenRitualPatch.cs::CSharpScript::2781030411603230437::1796890024::0::1::::
 GenesisPatch.cs::CSharpScript::1774145144647576920::1796890084::0::1::::<><><>0<>0<><>::
 LoopPowerPatch.cs::CSharpScript::474908289331959806::1796890120::0::1::::<><><>0<>0<><>::
 MatryoshkaPatches.cs::CSharpScript::2087455695484140868::1796856712::0::1::::<><><>0<>0<><>::
-NoteEnchantPatches.cs::CSharpScript::6582954968010779234::1796857155::0::1::::<><><>0<>0<><>::
+NoteEnchantPatches.cs::CSharpScript::6582954968010779234::1797548182::0::1::::<><><>0<>0<><>::
 OneForAllPatches.cs::CSharpScript::8935021643652456984::1796890224::0::1::::<><><>0<>0<><>::
 PoisonedStabPatch.cs::CSharpScript::383011962715287341::1796890304::0::1::::<><><>0<>0<><>::
 SlicePatch.cs::CSharpScript::6686966835145233200::1796890348::0::1::::<><><>0<>0<><>::
@@ -177,5 +168,5 @@ WristBlade.cs::CSharpScript::8225408944434681561::1795399600::0::1::::<><><>0<>0
 ::res://bin/::1789078209
 ::res://bin/ExportRelease/::1789078209
 ::res://bin/ExportRelease/net9.0/::1789078209
-::res://bin/ExportRelease/net9.0/publish/::1797200610
+::res://bin/ExportRelease/net9.0/publish/::1797552980
 AlecsAA.deps.json::JSON::-1::1796963130::0::1::::<><><>0<>0<><>::

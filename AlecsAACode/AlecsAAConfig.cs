@@ -24,7 +24,7 @@ public class AlecsAAConfig : SimpleModConfig
     public static bool Loop { get; set; } = true;
     public static bool OneForAll { get; set; } = true;
     public static bool PoisonedStab { get; set; } = true;
-    public static bool Slice { get; set; } = true;
+    public static bool Slice { get; set; } = false;
     public static bool SpectrumShift { get; set; } = true;
 
     [ConfigSection("Relic Additions")]

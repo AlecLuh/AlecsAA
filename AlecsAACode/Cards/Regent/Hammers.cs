@@ -20,7 +20,7 @@ public class Hammers() : AlecsAACard(1, CardType.Skill, CardRarity.Uncommon, Tar
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         List<CardModel> selection = (await CardSelectCmd
-            .FromCombatPile(choiceContext, PileType.Discard.GetPile(base.Owner), Owner, new CardSelectorPrefs(
+            .FromCombatPile(choiceContext, PileType.Draw.GetPile(Owner), Owner, new CardSelectorPrefs(
                 CardSelectorPrefs.TransformSelectionPrompt, DynamicVars.Cards.IntValue)))
             .ToList();
 
