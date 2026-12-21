@@ -17,7 +17,7 @@
   "ALECSAA-SOLAR_PANEL.description" : "Upon pickup, [gold]Enchant[/gold] a card with [purple]Star Powered[/purple].",
   "ALECSAA-SOLAR_PANEL.flavor" : "By capturing the light of stars, this device can produce immense energy.",
   "ALECSAA-SOLAR_PANEL.title" : "Solar Panel",
-  "ALECSAA-VOLATILE_MEMORY.description" : "Upon pickup, [gold]Enchant[/gold] up to [blue]{Cards}[/blue] {Cards:plural:Attack|Attacks} with [purple]Feral[/purple].",
+  "ALECSAA-VOLATILE_MEMORY.description" : "Upon pickup, [gold]Enchant[/gold] up to [blue]{Cards}[/blue] {Cards:plural:Attack|Attacks} with [purple]Ferality[/purple].",
   "ALECSAA-VOLATILE_MEMORY.flavor" : "Scavenged remains from the various automata scattered throughout the Spire.",
   "ALECSAA-VOLATILE_MEMORY.title" : "Volatile Memory",
   "ALECSAA-WRIST_BLADE.description" : "Upon pickup, [gold]Enchant[/gold] up to [blue]{Cards}[/blue] {Cards:plural:Attack|Attacks} with [purple]Underhanded[/purple].",

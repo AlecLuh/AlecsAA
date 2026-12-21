@@ -3,9 +3,9 @@
 AlecsAA.json::JSON::-1::1796791970::0::1::::<><><>0<>0<><>::
 export_presets.cfg::TextFile::-1::1795399454::0::1::::<><><>0<>0<><>::
 README.md::TextFile::-1::1797552943::0::1::::<><><>0<>0<><>::
-::res://AlecsAA/::1797205710
-mod_image.png::CompressedTexture2D::257942840157782414::1797205673::1797552984::1::::<><><>0<>0<>97f34c3d35b7eddeacd07a1f5a8204c4<>res://.godot/imported/mod_image.png-17e3858d0e0d18e63970631131a3a0f6.ctex::
-::res://AlecsAA/images/::1797205686
+::res://AlecsAA/::1797639058
+mod_image.png::CompressedTexture2D::257942840157782414::1797639058::1797552984::1::::<><><>0<>0<>97f34c3d35b7eddeacd07a1f5a8204c4<>res://.godot/imported/mod_image.png-17e3858d0e0d18e63970631131a3a0f6.ctex::
+::res://AlecsAA/images/::1797639055
 ::res://AlecsAA/images/card_portraits/::1796324586
 card.png::CompressedTexture2D::8902457519298990891::1795399454::1795399717::1::::<><><>0<>0<>23123036e3f95e06347ef83dab590e5a<>res://.godot/imported/card.png-675ff973a5b440cee432931ee0a80f5e.ctex::
 claw_machine.png::CompressedTexture2D::3385621740996503397::1795399717::1795480523::1::::<><><>0<>0<>cefec6563916af4a1abbc44a4e7fc352<>res://.godot/imported/claw_machine.png-709e6ac8845ae3f6bf6925d312ac2aec.ctex::
@@ -89,9 +89,9 @@ solar_panel.png::CompressedTexture2D::6352044095667123423::1795399718::179539972
 volatile_memory.png::CompressedTexture2D::6786581637529803804::1795399718::1795399728::1::::<><><>0<>0<>4bd37a4625c7af6436cc795dfd43d5b2<>res://.godot/imported/volatile_memory.png-0e2f3e075874eb0bb992a52f67d54ea0.ctex::
 wrist_blade.png::CompressedTexture2D::383068933750412151::1795399718::1795480523::1::::<><><>0<>0<>0908944adc349a38c406e0b7a894f2e2<>res://.godot/imported/wrist_blade.png-bcddc9b742e54d22f7cd4ea22f688f88.ctex::
 ::res://AlecsAA/localization/::1797552694
-::res://AlecsAA/localization/eng/::1797200592
+::res://AlecsAA/localization/eng/::1797638806
 ancients.json::JSON::-1::1795399454::0::1::::<><><>0<>0<><>::
-cards.json::JSON::-1::1797200592::0::1::::<><><>0<>0<><>::
+cards.json::JSON::-1::1797638806::0::1::::<><><>0<>0<><>::
 card_keywords.json::JSON::-1::1796496221::0::1::::<><><>0<>0<><>::
 enchantments.json::JSON::-1::1796496539::0::1::::<><><>0<>0<><>::
 events.json::JSON::-1::1796892066::0::1::::<><><>0<>0<><>::
@@ -99,8 +99,8 @@ powers.json::JSON::-1::1796891045::0::1::::<><><>0<>0<><>::
 relics.json::JSON::-1::1796133262::0::1::::<><><>0<>0<><>::
 settings_ui.json::JSON::-1::1796882068::0::1::::<><><>0<>0<><>::
 static_hover_tips.json::JSON::-1::1795399454::0::1::::<><><>0<>0<><>::
-::res://AlecsAACode/::1796887431
-AlecsAAConfig.cs::CSharpScript::6864717642413080530::1796881851::0::1::::<><><>0<>0<><>::
+::res://AlecsAACode/::1797637519
+AlecsAAConfig.cs::CSharpScript::6864717642413080530::1797637519::0::1::::<><><>0<>0<><>::
 MainFile.cs::CSharpScript::3132431514567202548::1796887431::0::1::::<><><>0<>0<><>::
 ::res://AlecsAACode/Cards/::1796881625
 AlecsAACard.cs::CSharpScript::5487455774622038125::1795399454::0::1::::<><><>0<>0<><>::
@@ -112,8 +112,8 @@ Vitrify.cs::CSharpScript::6288347520112158092::1795399600::0::1::::<><><>0<>0<><
 ::res://AlecsAACode/Cards/Necrobinder/::1797199173
 Conjure.cs::CSharpScript::8826083843694004481::1797199173::0::1::::<><><>0<>0<><>::
 Flick.cs::CSharpScript::730700514744770115::1795399600::0::1::::<><><>0<>0<><>::
-::res://AlecsAACode/Cards/Regent/::1796898431
-Hammers.cs::CSharpScript::2065037189291966771::1795399600::0::1::::<><><>0<>0<><>::
+::res://AlecsAACode/Cards/Regent/::1797638848
+Hammers.cs::CSharpScript::2065037189291966771::1797638848::0::1::::<><><>0<>0<><>::
 MinionReinforcement.cs::CSharpScript::3599218663471850634::1796898431::0::1::::<><><>0<>0<><>::
 Retrograde.cs::CSharpScript::7395082626072379767::1795533423::0::1::::<><><>0<>0<><>::
 TurbulentTakeoff.cs::CSharpScript::7295482840777321998::1795399600::0::1::::<><><>0<>0<><>::
@@ -168,5 +168,5 @@ WristBlade.cs::CSharpScript::8225408944434681561::1795399600::0::1::::<><><>0<>0
 ::res://bin/::1789078209
 ::res://bin/ExportRelease/::1789078209
 ::res://bin/ExportRelease/net9.0/::1789078209
-::res://bin/ExportRelease/net9.0/publish/::1797552980
+::res://bin/ExportRelease/net9.0/publish/::1797643009
 AlecsAA.deps.json::JSON::-1::1796963130::0::1::::<><><>0<>0<><>::
