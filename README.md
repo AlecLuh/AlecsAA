@@ -1,7 +1,7 @@
-Alec's Additions and Adjustments is a mod intended on changing base cards to make gameplay more interesting. 
+Alec's Additions and Adjustments is a mod intended on adding new content slightly modifying base content to make the overall gameplay more interesting. 
 
 To leave feedback, please visit the Steam Workshop page or the Discord thread within the official Slay the Spire server.
-- Steam:
+- Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=3858587965
 - Discord: https://discord.com/channels/309399445785673728/1544841216057933824
 
 
@@ -10,7 +10,7 @@ Credits:
 
 @MigMigHugh: Creation of all non-beta art assets.
 
-@Pengonut: Chinese localization of the mod.
+@Pengonut: Chinese localization of the mod (currently unfinished).
 
 @ActuallyEnbeon: Helped with the Transpiler code found in NoteEnchantPatches.
 
