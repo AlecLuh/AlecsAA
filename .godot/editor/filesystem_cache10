@@ -89,14 +89,14 @@ solar_panel.png::CompressedTexture2D::6352044095667123423::1795399718::179539972
 volatile_memory.png::CompressedTexture2D::6786581637529803804::1795399718::1795399728::1::::<><><>0<>0<>4bd37a4625c7af6436cc795dfd43d5b2<>res://.godot/imported/volatile_memory.png-0e2f3e075874eb0bb992a52f67d54ea0.ctex::
 wrist_blade.png::CompressedTexture2D::383068933750412151::1795399718::1795480523::1::::<><><>0<>0<>0908944adc349a38c406e0b7a894f2e2<>res://.godot/imported/wrist_blade.png-bcddc9b742e54d22f7cd4ea22f688f88.ctex::
 ::res://AlecsAA/localization/::1797552694
-::res://AlecsAA/localization/eng/::1797638806
+::res://AlecsAA/localization/eng/::1797979871
 ancients.json::JSON::-1::1795399454::0::1::::<><><>0<>0<><>::
-cards.json::JSON::-1::1797638806::0::1::::<><><>0<>0<><>::
+cards.json::JSON::-1::1797979871::0::1::::<><><>0<>0<><>::
 card_keywords.json::JSON::-1::1796496221::0::1::::<><><>0<>0<><>::
 enchantments.json::JSON::-1::1796496539::0::1::::<><><>0<>0<><>::
 events.json::JSON::-1::1796892066::0::1::::<><><>0<>0<><>::
 powers.json::JSON::-1::1796891045::0::1::::<><><>0<>0<><>::
-relics.json::JSON::-1::1796133262::0::1::::<><><>0<>0<><>::
+relics.json::JSON::-1::1797932812::0::1::::<><><>0<>0<><>::
 settings_ui.json::JSON::-1::1796882068::0::1::::<><><>0<>0<><>::
 static_hover_tips.json::JSON::-1::1795399454::0::1::::<><><>0<>0<><>::
 ::res://AlecsAACode/::1797637519
@@ -168,5 +168,5 @@ WristBlade.cs::CSharpScript::8225408944434681561::1795399600::0::1::::<><><>0<>0
 ::res://bin/::1789078209
 ::res://bin/ExportRelease/::1789078209
 ::res://bin/ExportRelease/net9.0/::1789078209
-::res://bin/ExportRelease/net9.0/publish/::1797643009
+::res://bin/ExportRelease/net9.0/publish/::1797979939
 AlecsAA.deps.json::JSON::-1::1796963130::0::1::::<><><>0<>0<><>::

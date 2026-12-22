@@ -9,7 +9,7 @@
   "ALECSAA-DRUM_OF_BATTLE.description" : "Draw {Cards:diff()} cards.\nAt the end of your turn, [gold]Exhaust[/gold] a random card in your [gold]Hand[/gold].",
   "ALECSAA-FLICK.description" : "[gold]Osty[/gold] deals {OstyDamage:diff()} damage.",
   "ALECSAA-FLICK.title" : "Flick",
-  "ALECSAA-FORGOTTEN_RITUAL.description" : "[gold]Exhaust[/gold].\nWhen this card is\n[gold]Exhausted[/gold], gain {Energy:energyIcons()}.",
+  "ALECSAA-FORGOTTEN_RITUAL.description" : "When this card is\n[gold]Exhausted[/gold], gain {Energy:energyIcons()}.",
   "ALECSAA-FREEFALL.description" : "Discard your [gold]Draw Pile[/gold].\nTrigger any [gold]Sly[/gold] effects.",
   "ALECSAA-FREEFALL.title" : "Freefall",
   "ALECSAA-GENESIS.description" : "Gain {StarsPerTurn:starIcons()}.\nAt the start of your turn, gain {StarsPerTurn:starIcons()}.",

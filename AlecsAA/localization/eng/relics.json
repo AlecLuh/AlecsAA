@@ -1,5 +1,5 @@
 {
-  "ALECSAA-CHAMPION_BELT.description" : "Upon pickup, [gold]Enchant[/gold] up to [blue]{Cards}[/blue] {Cards:plural:Attack|Attacks} with [purple]Heavy[/purple].",
+  "ALECSAA-CHAMPION_BELT.description" : "Upon pickup, [gold]Enchant[/gold] up to [blue]{Cards}[/blue] {Cards:plural:Attack|Attacks} with [purple]Heavy[/purple] [blue]{HeavyAmount:diff()}[/blue].",
   "ALECSAA-CHAMPION_BELT.flavor" : "A hefty belt sought after by the strongest of fighters.",
   "ALECSAA-CHAMPION_BELT.title" : "Champion Belt",
   "ALECSAA-DEATH_WHISTLE.description" : "Upon pickup, [gold]Enchant[/gold] up to [blue]{Cards}[/blue] {Cards:plural:card|cards} with [purple]Handy[/purple].",
