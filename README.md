@@ -6,6 +6,7 @@ To leave feedback, please visit the Steam Workshop page or the Discord thread wi
 
 
 Credits:
+
 @AlecLuh: Design, programming, creation, and management of the project. 
 
 @MigMigHugh: Creation of all non-beta art assets.
