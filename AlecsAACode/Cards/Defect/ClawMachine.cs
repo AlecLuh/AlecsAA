@@ -32,7 +32,7 @@ public class ClawMachine() : AlecsAACard(2, CardType.Attack, CardRarity.Uncommon
     }
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [
-        new DamageVar(5, ValueProp.Move),
+        new DamageVar(6, ValueProp.Move),
         new RepeatVar(2)
     ];
 

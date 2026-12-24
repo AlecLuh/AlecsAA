@@ -18,7 +18,6 @@ public class ConfigPatches
         ClawMachine => AlecsAAConfig.ClawMachine,
         Conjure => AlecsAAConfig.Conjure,
         Doppelganger => AlecsAAConfig.Doppelganger,
-        Flick => AlecsAAConfig.Flick,
         Freefall => AlecsAAConfig.Freefall,
         Hammers => AlecsAAConfig.Hammers,
         Retrograde => AlecsAAConfig.Retrograde,
@@ -50,7 +49,6 @@ public class ConfigPatches
         "LOOP" or "LOOP_POWER" => AlecsAAConfig.Loop,
         "ONE_FOR_ALL" => AlecsAAConfig.OneForAll,
         "POISONED_STAB" => AlecsAAConfig.PoisonedStab,
-        "SLICE" => AlecsAAConfig.Slice,
         "SPECTRUM_SHIFT" => AlecsAAConfig.SpectrumShift,
         _ => false
     };
