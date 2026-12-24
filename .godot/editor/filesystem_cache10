@@ -1,6 +1,6 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1798066425
-AlecsAA.json::JSON::-1::1796791970::0::1::::<><><>0<>0<><>::
+::res://::1798089364
+AlecsAA.json::JSON::-1::1798089364::0::1::::<><><>0<>0<><>::
 export_presets.cfg::TextFile::-1::1795399454::0::1::::<><><>0<>0<><>::
 README.md::TextFile::-1::1797980650::0::1::::<><><>0<>0<><>::
 ::res://AlecsAA/::1797639058
@@ -169,10 +169,10 @@ Vitrify.cs::CSharpScript::6288347520112158092::1795399600::0::1::::<><><>0<>0<><
 ::res://AlecsAACode/Cards/Necrobinder/::1797199173
 Conjure.cs::CSharpScript::8826083843694004481::1797199173::0::1::::<><><>0<>0<><>::
 Flick.cs::CSharpScript::730700514744770115::1795399600::0::1::::<><><>0<>0<><>::
-::res://AlecsAACode/Cards/Regent/::1797638848
+::res://AlecsAACode/Cards/Regent/::1798087985
 Hammers.cs::CSharpScript::2065037189291966771::1797638848::0::1::::<><><>0<>0<><>::
 MinionReinforcement.cs::CSharpScript::3599218663471850634::1796898431::0::1::::<><><>0<>0<><>::
-Retrograde.cs::CSharpScript::7395082626072379767::1795533423::0::1::::<><><>0<>0<><>::
+Retrograde.cs::CSharpScript::7395082626072379767::1798087985::0::1::::<><><>0<>0<><>::
 TurbulentTakeoff.cs::CSharpScript::7295482840777321998::1795399600::0::1::::<><><>0<>0<><>::
 ::res://AlecsAACode/Cards/Silent/::1796893810
 Freefall.cs::CSharpScript::1259977808093080062::1796893810::0::1::::<><><>0<>0<><>::
@@ -224,8 +224,8 @@ WristBlade.cs::CSharpScript::8225408944434681561::1795399600::0::1::::<><><>0<>0
 ::res://bin/::1789078209
 ::res://bin/ExportRelease/::1789078209
 ::res://bin/ExportRelease/net9.0/::1789078209
-::res://bin/ExportRelease/net9.0/publish/::1798087824
-AlecsAA.deps.json::JSON::-1::1798073247::0::1::::<><><>0<>0<><>::
+::res://bin/ExportRelease/net9.0/publish/::1798089388
+AlecsAA.deps.json::JSON::-1::1798089388::0::1::::<><><>0<>0<><>::
 ::res://workshop_assets/::1797982150
 cards.png::CompressedTexture2D::8406133837289479195::1797980650::1797982150::1::::<><><>0<>0<>291b794e78a65b9f6189316cabcdf148<>res://.godot/imported/cards.png-ab0128c1dac9936dbb4facef1805b507.ctex::
 claw_cards.png::CompressedTexture2D::7132347682497719120::1797980650::1797982147::1::::<><><>0<>0<>39d2c42c464762464ed79c2029e0fe1d<>res://.godot/imported/claw_cards.png-8966b91903be628631a94bfd08251832.ctex::
