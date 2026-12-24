@@ -2,13 +2,13 @@ using BaseLib.Config;
 
 namespace AlecsAA.AlecsAACode;
 
+[ConfigHoverTipsByDefault]
 public class AlecsAAConfig : SimpleModConfig
 {
     [ConfigSection("Card Additions")]
     public static bool ClawMachine { get; set; } = true;
     public static bool Conjure { get; set; } = true;
     public static bool Doppelganger { get; set; } = true;
-    public static bool Flick { get; set; } = true;
     public static bool Freefall { get; set; } = true;
     public static bool Hammers { get; set; } = true;
     public static bool Retrograde { get; set; } = true;
@@ -24,7 +24,6 @@ public class AlecsAAConfig : SimpleModConfig
     public static bool Loop { get; set; } = true;
     public static bool OneForAll { get; set; } = true;
     public static bool PoisonedStab { get; set; } = true;
-    public static bool Slice { get; set; } = false;
     public static bool SpectrumShift { get; set; } = true;
 
     [ConfigSection("Relic Additions")]

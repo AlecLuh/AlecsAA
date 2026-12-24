@@ -10,7 +10,7 @@ namespace AlecsAA.AlecsAACode.Cards.Regent;
 [Pool(typeof(RegentCardPool))]
 public class Retrograde() : AlecsAACard(0, CardType.Power, CardRarity.Uncommon, TargetType.Self)
 {
-    public override int CanonicalStarCost => 2;
+    public override int CanonicalStarCost => 1;
     
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
     {
