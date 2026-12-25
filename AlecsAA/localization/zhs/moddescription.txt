@@ -1,0 +1,47 @@
+Alecs Additions & Adjustments（Alecs的内容、平衡拓展包） 通过新增内容与调整现有内容，为《杀戮尖塔2》的玩法带来有趣的变化。
+
+支持语言：英语、中文（如果你愿意帮助翻译成其他语言，欢迎联系作者）
+
+[hr][/hr]
+
+[h1]商店附魔遗物[/h1]
+每个角色都有一件专属商店遗物，提供独特的附魔，以强化其玩法中的某个方面。
+
+[img]https://raw.githubusercontent.com/AlecLuh/AlecsAA/master/workshop_assets/shop_relics.png[/img]
+
+[h1]事件调整[/h1]
+玩偶室现在有5种可能出现的遗物。随着可选遗物增多，不妨多花点时间寻找你中意的玩偶。
+
+[img]https://raw.githubusercontent.com/AlecLuh/AlecsAA/master/workshop_assets/doll_room_relics.png[/img]
+
+未来，MOD也希望丰富其他事件。例如，让多尼斯异鸟蛋事件拥有攻击牌（目前的异鸟扑击）、技能牌和能力牌三种不同的可能性，各自拥有独特的进化路线。
+
+[h1]新增卡牌[/h1]
+新增了多种卡牌，为玩法带来有趣的新点子，如下所示：
+
+[img]https://raw.githubusercontent.com/AlecLuh/AlecsAA/master/workshop_assets/cards.png[/img]
+
+[h1]卡牌调整[/h1]
+对部分卡牌进行了调整，以改善平衡，并为各角色的牌组引入有趣的玩法。
+
+例如，迫降作为一张仅需1点能量、能对全体敌人造成大量伤害的攻击牌，似乎过于容易打出。因此，它被调整为2费攻击牌，并以更高的伤害作为补偿。这也让生成碎屑的几张牌——碰撞轨迹、一波三折、迫降——在耗能和稀有度上形成逐级递增的关系，类似于储君牌组中施加易伤或虚弱的陨星、伽马爆破、彗星。
+
+[img]https://raw.githubusercontent.com/AlecLuh/AlecsAA/master/workshop_assets/debris_cards.png[/img]
+
+另一个例子是爪击：它现在会强化所有名称中含有“爪击”的牌，来配合模组中添加的其他“爪击”牌。这样，打出爪击也能强化爪击？抓机！，带来新的有趣配合。
+
+[img]https://raw.githubusercontent.com/AlecLuh/AlecsAA/master/workshop_assets/claw_cards.png[/img]
+
+[h1]自由配置[/h1]
+每项功能都可以在设置菜单中单独开关，你可以保留喜欢的功能，关闭不喜欢的功能。
+
+[hr][/hr]
+
+[h1]未来计划[/h1]
+在后续更新中，我希望加入更多新内容，例如先古之民 Mazaleth（乌鸦之神）、每位先古之民的新遗物、更多卡牌等。
+
+[h1]链接与反馈[/h1]
+如果你想反馈模组相关问题，最方便的方式是在下方链接的《杀戮尖塔2》Discord 讨论帖中联系我。GitHub 仓库也已公开，欢迎查看源代码或提交拉取请求。
+
+Discord: https://discord.com/channels/309399445785673728/1544841216057933824
+GitHub: https://github.com/AlecLuh/AlecsAA
