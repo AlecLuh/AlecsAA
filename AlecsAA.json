@@ -2,7 +2,6 @@
   "id": "AlecsAA",
   "name": "Alec's Additions and Adjustments",
   "author": "alecl",
-  "description": "A configurable mod focused on introducing interesting twists to Slay the Spire 2's gameplay via the addition of new content and through adjusting existing content.",
   "version": "v1.2.0",
   "min_game_version": "0.107.0",
   "has_pck": true,

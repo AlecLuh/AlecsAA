@@ -1,0 +1,5 @@
+{
+  "DOLL_ROOM.pages.DU_VU_DOLL.description": "一阵不祥的低语盖过了一切声响。\n[jitter][red]“用你的痛苦喂养我。”[/red][/jitter]",
+  "DOLL_ROOM.pages.INITIAL.options.EXAMINE.description": "失去[red]{ExamineHpLoss}[/red]点生命。从[blue]5[/blue]尊[gold]玩偶遗物[/gold]中选择[blue]1[/blue]尊带走。",
+  "DOLL_ROOM.pages.MATRYOSHKA.description": "打开这个绘有精美图案的玩偶后，你发现里面还藏着另一个玩偶。旁边夹着一张纸条。\n[blue]“有什么比一个更好？两个！”[/blue]"
+}

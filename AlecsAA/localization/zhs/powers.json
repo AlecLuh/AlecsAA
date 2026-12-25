@@ -1,0 +1,11 @@
+{
+  "ALECSAA-DRUM_OF_BATTLE_POWER.description": "在你的回合结束时，随机[gold]消耗[/gold]你[gold]手牌[/gold]中的一张牌。",
+  "ALECSAA-DRUM_OF_BATTLE_POWER.smartDescription": "在你的回合结束时，随机[gold]消耗[/gold]你[gold]手牌[/gold]中的[blue]{Amount}[/blue]张{Amount:plural:牌|牌}。",
+  "ALECSAA-DRUM_OF_BATTLE_POWER.title": "战鼓",
+  "ALECSAA-LOOP_POWER.description": "你最右侧的充能球额外触发一次被动能力。",
+  "ALECSAA-LOOP_POWER.smartDescription": "你最右侧的充能球额外触发[blue]{Amount}[/blue]{Amount:plural:次|次}被动能力。",
+  "ALECSAA-RETROGRADE_POWER.description": "在你的回合开始时，抽1张牌，并将你[gold]手牌[/gold]中的一张牌放到[gold]抽牌堆[/gold]顶部。",
+  "ALECSAA-RETROGRADE_POWER.selectionScreenPrompt": "选择要放到你抽牌堆顶的牌",
+  "ALECSAA-RETROGRADE_POWER.smartDescription": "在你的回合开始时，抽{Amount:plural:[blue]{}[/blue]张牌|[blue]{}[/blue]张牌}，并将你[gold]手牌[/gold]中的{Amount:plural:[blue]{}[/blue]张牌|[blue]{}[/blue]张牌}放到[gold]抽牌堆[/gold]顶部。",
+  "ALECSAA-RETROGRADE_POWER.title": "逆行倒施"
+}
