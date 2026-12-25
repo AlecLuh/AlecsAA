@@ -11,7 +11,7 @@ Credits:
 
 @MigMigHugh: Creation of all non-beta art assets.
 
-@Pengonut: Chinese localization of the mod (currently unfinished).
+@Pengonut: Chinese localization of the mod.
 
 @ActuallyEnbeon: Helped with the Transpiler code found in NoteEnchantPatches.
 
