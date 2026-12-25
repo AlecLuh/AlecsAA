@@ -1,0 +1,47 @@
+Alec's Additions & Adjustments is a mod focused on introducing interesting twists to Slay the Spire 2's gameplay via the addition of new content and through adjusting existing content.
+
+Supported Languages: English (please reach out if you wish to help translate for any other language)
+
+[hr][/hr]
+
+[h1]Shop Enchant Relics[/h1]
+Each character receives an exclusive shop relic with a unique enchant intended to help a specific part of their kit.
+
+[img]https://raw.githubusercontent.com/AlecLuh/AlecsAA/master/workshop_assets/shop_relics.png[/img]
+
+[h1]Event Modifications[/h1]
+The Doll Room now has 5 possible relics, making the final option, Examine, more worth considering due to the larger pool of choices.
+
+[img]https://raw.githubusercontent.com/AlecLuh/AlecsAA/master/workshop_assets/doll_room_relics.png[/img]
+
+In the future, I'd also like to enrich some other events, such as diversifying the Byrdonis Egg event to have 3 different possibilities—an Attack (the current Byrd Swoop), a Skill, and a Power—each with their own unique evolutions.
+
+[h1]Card Additions[/h1]
+A variety of cards are added to introduce interesting ideas to the gameplay, seen below:
+
+[img]https://raw.githubusercontent.com/AlecLuh/AlecsAA/master/workshop_assets/cards.png[/img]
+
+[h1]Card Adjustments[/h1]
+Certain adjustments are made for balancing and to introduce fun ideas to character decks.
+
+For example, Crash Landing feels a bit too easy to play as a 1-energy massive AOE attack, so it got reworked into a 2-energy attack compensated with some bigger damage numbers. This change also creates a climbing cost/rarity effect between the debris generation cards—Collision Course, Turbulent Take-Off, and Crash Landing—analogous to the same pattern seen with the vulnerable/weak cards in Regent's deck—Falling Star, Gamma Blast, and Comet.
+
+[img]https://raw.githubusercontent.com/AlecLuh/AlecsAA/master/workshop_assets/debris_cards.png[/img]
+
+Another example is the change to Claw such that it now buffs any cards containing the word "Claw", functioning similar to how a card like Perfected Strike gets buffed by any card containing the word "Strike." This allows Claw Machine to receive buffs from Claws played, thereby introducing an interesting new synergy space.
+
+[img]https://raw.githubusercontent.com/AlecLuh/AlecsAA/master/workshop_assets/claw_cards.png[/img]
+
+[h1]Configurability[/h1]
+Every feature is toggleable in the config menu, so you can choose which features you like and turn off those that you don't.
+
+[hr][/hr]
+
+[h1]Future[/h1]
+With future iterations, I hope to add new content, like a Mazaleth ancient, a new relic for each ancient, additional cards, and more.
+
+[h1]Links & Feedback[/h1]
+For feedback on the mod, the best way to reach me is on the Slay the Spire 2 Discord thread, linked below. The GitHub is public if you'd like to see the raw code or make a pull request.
+
+Discord: https://discord.com/channels/309399445785673728/1544841216057933824
+GitHub: https://github.com/AlecLuh/AlecsAA
