@@ -20,7 +20,7 @@ public static class PatchingUtilities
         {
             // DeclaredOnly: only getters actually written in this class
             var getter = type.GetProperty(propertyName, flags)?.GetMethod;
-            if (getter != null && !getter.IsAbstract)
+            if (getter != null && !getter.IsAbstract && !getter.ContainsGenericParameters)
                 yield return getter;
         }
     }
